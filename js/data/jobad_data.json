@@ -1,0 +1,11 @@
+[
+  {
+    "logo":    "../images/1.png",
+    "alt":     "saft",
+    "title":   "Nomad Insurance by SafetyWing",
+    "desc":    "Global health coverage for remote workers and nomads",
+    "btnText": "Sign up today",
+    "btnUrl":  "#",
+    "active":  true
+  }
+]

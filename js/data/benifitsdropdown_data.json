@@ -1,0 +1,10 @@
+[
+  { "text": "💵 Salary",           "active": true },
+  { "text": "🎪 Benefits",         "active": true },
+  { "text": "🏥 Health Insurance", "active": true },
+  { "text": "🏠 Home Office",      "active": true },
+  { "text": "🕒 Flexible Hours",   "active": true },
+  { "text": "🧘 Wellness Stipend", "active": true },
+  { "text": "📚 Learning Budget",  "active": true },
+  { "text": "👨‍✈️ Lead",            "active": true }
+]

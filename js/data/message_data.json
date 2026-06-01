@@ -1,0 +1,18 @@
+{
+
+  "image":      "../images/ms-ads.avif",
+  "imageAlt":   "Remote Work",
+  "title":      "Unlock your remote career potential with",
+  "titleSpan":  "Remote OK Premium",
+  "desc":       "Get exclusive access and be the first to apply to",
+  "strong1":    "100,000+ remote jobs",
+  "desc2":      "from",
+  "strong2":    "10,000+ top companies",
+  "desc3":      "and land your dream remote position!",
+  "rating":     "4.8/5 from 10,000+ reviews",
+  "stars":      5,
+  "halfStar":   true,
+  "btnText":    "Get instant access",
+  "btnUrl":     "#",
+  "active":     true
+}

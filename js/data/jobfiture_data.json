@@ -1,0 +1,25 @@
+[
+  {
+    "id":       1,
+    "logo":     "../images/2.webp",
+    "alt":      "pic",
+    "title":    "Junior Crypto Analyst & Trader",
+    "verified": true,
+    "company":  "ELEMENTAL TERRA",
+    "tags": [
+      { "text": "🌏 Worldwide" },
+      { "text": "💰 $50k - $70k" },
+      { "text": "⏰ Part time" }
+    ],
+    "categories": [
+      { "text": "Other" },
+      { "text": "Crypto" },
+      { "text": "Finance" }
+    ],
+    "posted":   "18d",
+    "btnText":  "Apply Now",
+    "btnUrl":   "#",
+    "featured": true,
+    "active":   true
+  }
+]

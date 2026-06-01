@@ -1,0 +1,9 @@
+{
+  "placeholder": "💵 Salary",
+  "header":      "Minimum",
+  "currency":    "$",
+  "unit":        "k/year",
+  "min":         0,
+  "max":         200,
+  "default":     0
+}

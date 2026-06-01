@@ -1,0 +1,334 @@
+/*=========================================
+   Company Name : OTRESS TECHNOLOGY
+   Developer    : Toch Kilin
+   Created Date : 20/02/2026
+   Project      : Remote Ok
+   Description  : Main login css file
+  =========================================*/
+
+
+body {
+    margin: 0;
+    background-image: url('../images/bg-login.avif');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    font-family: system-ui, sans-serif, Nunito, Helvetica, Arial, sans-serif !important;
+    position: relative;
+    overflow: hidden;
+}
+
+   /*==============================
+        background login
+  ==================================*/
+.bg {
+    position: absolute;
+    margin: 0;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+  }
+
+
+nav {
+  position: relative;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 28px;
+
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #fff;
+  font-weight: 700;
+  font-size: 16px;
+}
+
+
+
+.logo-icon {
+  width: 36px; 
+  height: 36px;
+  background: #1a1a1a;
+  border-radius: 50%;
+  display: flex; align-items: center; 
+  justify-content: center;
+  font-size: 13px;
+  color: #fff;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+  border: 1px solid #fff;
+}
+
+.logo-icon:hover{
+  opacity: 0.5;
+}
+
+.icon-down {
+  font-size: 12px;
+  margin-right: 20px;
+  
+}
+
+.nav-action {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/*==============================
+        btn 3
+  ==================================*/
+.btn-3{
+  padding: 9px 12px;
+  border-radius: 12px;
+  font-size: 15px;
+  font-weight: 800;
+
+}
+
+.btn-health {
+  background: rgb(86, 86, 194);
+  color: #fff;
+  border: 2px solid rgb(86, 86, 194);
+ 
+  
+  border-radius: 12px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.btn-health:hover {
+    background-color: #ffffff15;
+    border: 2px solid #2a9689;
+    color: #5ffae8; 
+}
+
+.btn-post {
+  background: rgb(0, 114, 177);
+  color: #fff;
+  border: 2px solid rgb(0, 114, 177);
+ 
+  
+  border-radius: 12px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.btn-post:hover {
+    background-color: #ffffff16;
+    border: 2px solid rgb(0, 114, 177)
+    color:rgb(0, 114, 177);
+    
+}
+
+
+.btn-login {
+  background: #fff;
+  color: #1a1a1a;
+  border: 2px solid #1a1a1a;  
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.btn-login:hover { 
+
+    background: #f0f0f0; 
+    background-color: #000;
+    color: #fff;
+}
+
+   /*==============================
+        card login
+  ==================================*/
+
+.big-card{
+  position: relative;
+  z-index: 5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: calc(100vh - 65px);
+}
+
+
+.card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  width: 400px;
+  box-shadow: 0 24px 80px rgba(0,0,0,0.25);
+  animation: slideUp 0.5s ease both;
+}
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.card h1 {
+  font-size: 26px;
+  font-weight: 700;
+  color: #0f1117;
+  text-align: center;
+  line-height: 1.35;
+  margin-bottom: 28px;
+}
+
+.card h1 span {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.user-input {
+  position: relative;
+  margin-bottom: 8px;
+}
+
+.user-input input {
+width: 93%;
+padding: 9px;
+border: 1px solid #ddd;
+border-radius: 8px;
+font-size: 15px;
+outline: none;
+transition: 0.2s;
+background: #fafafa;
+margin-top: 25px;
+}
+
+.user-input input:focus {
+box-shadow: 0 0 0 4px palevioletred;
+background: #fff;
+}
+
+.user-input input::placeholder {
+  color: #9ca3af;
+}
+
+.btn-email {
+  background: #0073ab;
+  color: #fff;
+  border: 2px solid #0073ab;
+  transition: background 0.2s, transform 0.1s;
+  margin-bottom: 8px;
+  font-weight: 800;
+}
+.btn-f-15{
+  width: 98%;
+  font-size: 15px;
+  border-radius: 12px;
+  padding: 9px;
+  cursor: pointer;
+}
+.btn-email:hover { 
+  background: transparent;
+  color: #0073ab; 
+}
+.btn-email:active { 
+  transform: scale(0.98); 
+}
+
+.line-or {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 5px;
+  color: #9ca3af;
+  font-size: 13px;
+  
+}
+.line-or::before, .line-or::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: #e5e7eb;
+}
+
+.btn-google {
+  background: #fff;
+  color: #1a1a1a;
+  border: 1.5px solid #d1d5db;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  transition: background 0.2s, border-color 0.2s;
+  margin-bottom: 5px;
+}
+.btn-google:hover { background: #f9fafb; border-color: #9ca3af; }
+
+.google-icon {
+  width: 20px; height: 20px;
+}
+
+.signup-text {
+  text-align: center;
+  font-size: 14px;
+  color: #4b5563;
+  margin-bottom: 10px;
+}
+
+.signup-text a {
+  color: #1a1a1a;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.foot-login {
+  text-align: center;
+  font-size: 12px;
+  color: #9ca3af;
+}
+
+.foot-login a {
+  color: #9ca3af;
+  text-decoration: underline;
+}
+.card h1.find-text{
+    margin: 0;
+    padding: 0;
+    font-weight: 800;
+}
+
+/*=========================================
+   Mobile respone
+=========================================*/
+
+@media (max-width: 768px) {
+
+  nav {
+    padding: 12px 16px;
+  }
+
+  .nav-action {
+    gap: 6px;
+  }
+
+  .btn-3 {
+    padding: 8px 10px;
+    font-size: 13px;
+  }
+
+  .big-card {
+    height: auto;
+    margin-top: 60px;
+    padding: 40px 16px;
+  }
+
+  .card {
+    border-radius: 0;
+    padding: 20px;
+  }
+
+  .card h1 {
+    font-size: 20px;
+  }
+
+}

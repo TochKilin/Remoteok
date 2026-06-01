@@ -1,0 +1,66 @@
+{
+  "logo": {
+    "img": "../images/logo-square.webp",
+    "alt": "Logo",
+    "active": true
+  },
+  "menu": [
+    {
+      "section": null,
+      "items": [
+        { "text": "🧘 Join Remote OK","url": "" },
+        { "text": "👋 Log in",        "url": "" }
+      ]
+    },
+    {
+      "section": "GENERAL",
+      "items": [
+        { "text": "🎯 Frontpage",     "url": "" },
+        { "text": "🚢 Remote jobs",   "url": "" },
+        { "text": "🌓 Dark mode",     "url": "" },
+        { "text": "🧘 Hire remote...","url": "" },
+        { "text": "🚨 Post a job",    "url": "" },
+        { "text": "⭐ Go premium",    "url": "" }
+      ]
+    },
+    {
+      "section": "TOP JOBS",
+      "items": [
+        { "text": "🦾 AI Jobs",         "url": "" },
+        { "text": "⏰ Async jobs",       "url": "" },
+        { "text": "🌍 Distributed team", "url": "" },
+        { "text": "🎧 Support jobs",     "url": "" },
+        { "text": "🤓 Engineer jobs",    "url": "" },
+        { "text": "🤓 Software jobs",    "url": "" },
+        { "text": "👵 Senior jobs",      "url": "" },
+        { "text": "⚒️ Technical jobs",   "url": "" }
+      ]
+    },
+    {
+      "section": "COMPANY",
+      "items": [
+        { "text": "🦾 AI Jobs",         "url": "" },
+        { "text": "⏰ Async jobs",       "url": "" },
+        { "text": "🌍 Distributed team", "url": "" },
+        { "text": "🎧 Support jobs",     "url": "" },
+        { "text": "🤓 Engineer jobs",    "url": "" },
+        { "text": "🤓 Software jobs",    "url": "" },
+        { "text": "👵 Senior jobs",      "url": "" },
+        { "text": "⚒️ Technical jobs",   "url": "" }
+      ]
+    },
+    {
+      "section": "FEEDS",
+      "items": [
+        { "text": "🦾 AI Jobs",         "url": "" },
+        { "text": "⏰ Async jobs",       "url": "" },
+        { "text": "🌍 Distributed team", "url": "" },
+        { "text": "🎧 Support jobs",     "url": "" },
+        { "text": "🤓 Engineer jobs",    "url": "" },
+        { "text": "🤓 Software jobs",    "url": "" },
+        { "text": "👵 Senior jobs",      "url": "" },
+        { "text": "⚒️ Technical jobs",   "url": "" }
+      ]
+    }
+  ]
+}

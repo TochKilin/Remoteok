@@ -1,0 +1,188 @@
+[
+  {
+    "id": 1,
+    "logo": "../images/2.webp",
+    "alt": "pic",
+    "title": "Junior Crypto Analyst & Trader",
+    "verified": true,
+    "company": "ELEMENTAL TERRA",
+    "cardclass": "featured-blue",
+    "statusclass": "status-3",
+    "btnclass": "btn-signup",
+    "tags": [
+      { "text": "🌏 Worldwide" },
+      { "text": "💰 $50k - $70k" },
+      { "text": "⏰ Part time" }
+    ],
+    "categories": [
+      { "text": "Other" },
+      { "text": "Crypto" },
+      { "text": "Finance" }
+    ],
+    "posted": "18d",
+    "btntext": "Apply Now",
+    "btnurl": "#",
+    "active": true
+  },
+  {
+    "id": 2,
+    
+    "logo": "../images/3.webp",
+    "alt": "pic",
+    "title": "STILL HIRING Virtual Assistant $1k...",
+    "verified": false,
+    "company": "Lance Bridges Estimate and Quotation Company...",
+    "cardclass": "featured-yellow",
+    "btnclass": "btn-signup bg-blue-2D",
+    "tags": [
+      { "text": "us United States" },
+      { "text": "💰 $90k - $140k" }
+    ],
+    "categories": [
+      { "text": "Sales" },
+      { "text": "Marketing" },
+      { "text": "Admin" }
+    ],
+    "posted": "26d",
+    "btntext": "Apply Now",
+    "btnurl": "#",
+    "active": true
+  },
+  {
+    "id": 3,
+    "logo": "../images/4.webp",
+    "alt": "pic",
+    "title": "Senior Marketing Manager Paid Ads 🎈",
+    "verified": false,
+    "company": "Acebet.com",
+    "cardclass": "bg-yellow",
+    "btnclass": "btn-signup bg-blue-2D",
+    "tags": [
+      { "text": "🌏 Worldwide" },
+      { "text": "💰 $200k - $500k" }
+    ],
+    "categories": [
+      { "text": "Marketing" },
+      { "text": "Sale" }
+    ],
+    "posted": "4d",
+    "btntext": "Apply Now",
+    "btnurl": "#",
+    "active": true
+  },
+  {
+    "id": 4,
+    "logo": "../images/pro1.webp",
+    "alt": "pic",
+    "title": "IT Officer senoir",
+    "verified": false,
+    "company": "GOAL Uganda",
+    "cardclass": "featured-white",
+    "btnclass": "btn-signup bg-blue-2D",
+    "tags": [
+      { "text": "us United States" },
+      { "text": "💰 $90k - $140k" }
+    ],
+    "categories": [
+      { "text": "Consultant" },
+      { "text": "Consulting" }
+    ],
+    "posted": "26d",
+    "btntext": "Apply Now",
+    "btnurl": "#",
+    "active": true
+  },
+  {
+    "id": 5,
+    "logo": "../images/pro2.webp",
+    "alt": "pic",
+    "title": "Finance Officer",
+    "verified": false,
+    "company": "GOAL Uganda",
+    "cardclass": "featured-white",
+    "btnclass": "btn-signup bg-blue-2D",
+    "tags": [
+      { "text": "us United States" },
+      { "text": "💰 $90k - $140k" }
+    ],
+    "categories": [
+      { "text": "Technical" },
+      { "text": "Teach" },
+      { "text": "Content" }
+    ],
+    "posted": "26d",
+    "btntext": "Apply Now",
+    "btnurl": "#",
+    "active": true
+  },
+  {
+    "id": 6,
+    "logo": "../images/pro3.webp",
+    "alt": "pic",
+    "title": "SAP WalkMe Development Senior Consultant",
+    "verified": false,
+    "company": "New Era Technology",
+    "cardclass": "featured-white",
+    "btnclass": "btn-signup bg-blue-2D",
+    "tags": [
+      { "text": "us United States" },
+      { "text": "💰 $90k - $140k" }
+    ],
+    "categories": [
+      { "text": "Security" },
+      { "text": "Support" },
+      { "text": "Growth" }
+    ],
+    "posted": "26d",
+    "btntext": "Apply Now",
+    "btnurl": "#",
+    "active": true
+  },
+  {
+    "id": 7,
+    "logo": "../images/3.webp",
+    "alt": "pic",
+    "title": "Technical Architect AUS Company",
+    "verified": false,
+    "company": "Anypear",
+    "cardclass": "featured-white",
+    "btnclass": "btn-signup bg-blue-2D",
+    "tags": [
+      { "text": "us United States" },
+      { "text": "💰 Upgrade to Premium to see..." }
+    ],
+    "categories": [
+      { "text": "Architect" },
+      { "text": "Consultant" },
+      { "text": "Design" }
+    ],
+    "posted": "26d",
+    "btntext": "Apply Now",
+    "btnurl": "#",
+    "active": true
+  },
+
+  {
+    "id": 8,
+    "logo": "../images/pro4.webp",
+    "alt": "pic",
+    "title": "Technical Architect AUS Company",
+    "verified": false,
+    "company": "Anypear",
+    "cardclass": "featured-white",
+    "btnclass": "btn-signup bg-blue-2D",
+    "tags": [
+      { "text": "us United States" },
+      { "text": "💰 Upgrade to Premium to see..." }
+    ],
+    "categories": [
+      { "text": "Architect" },
+      { "text": "Consultant" },
+      { "text": "Design" }
+    ],
+    "posted": "26d",
+    "btntext": "Apply Now",
+    "btnurl": "#",
+    "active": true
+  }
+]

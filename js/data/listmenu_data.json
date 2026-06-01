@@ -1,0 +1,10 @@
+[
+  { "text": "🎧 Support",    "tooltip": "Suggested filter, tap to add", "active": true },
+  { "text": "🤓 Engineer",   "tooltip": "Suggested filter, tap to add", "active": true },
+  { "text": "🤓 Software",   "tooltip": "Suggested filter, tap to add", "active": true },
+  { "text": "👵 Senior",     "tooltip": "Suggested filter, tap to add", "active": true },
+  { "text": "🛠 Technical",  "tooltip": "Suggested filter, tap to add", "active": true },
+  { "text": "💼 Management", "tooltip": "Suggested filter, tap to add", "active": true },
+  { "text": "🚀 Growth",     "tooltip": "Suggested filter, tap to add", "active": true },
+  { "text": "👨‍✈️ Lead",      "tooltip": "Suggested filter, tap to add", "active": true }
+]

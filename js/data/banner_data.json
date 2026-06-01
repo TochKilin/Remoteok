@@ -1,0 +1,10 @@
+[
+  {
+    "text1":     "👉 Hiring remotely? Reach",
+    "highlight": "2,500,000+ remote workers",
+    "text2":     "on the 🏆 #1 Remote Job Platform",
+    "btntext":   "Post a remote job →",
+    "btnurl":    "../pages/postjoblpage.html",
+    "hidetext":  "Hide this"
+  }
+]

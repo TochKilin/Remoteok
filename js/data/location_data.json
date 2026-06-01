@@ -1,0 +1,11 @@
+[
+  { "text": "🌏 Worldwide",      "active": true },
+  { "text": "🏔 North America",  "active": true },
+  { "text": "💃 Latin America",  "active": true },
+  { "text": "🦁 Africa",         "active": true },
+  { "text": "🕌 Middle East",    "active": true },
+  { "text": "🌊 Oceania",        "active": true },
+  { "text": "👨‍✈️ United States", "active": true },
+  { "text": "🎨 United Kingdom", "active": true },
+  { "text": "🚥 Germany",        "active": true }
+]

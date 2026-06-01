@@ -1,0 +1,168 @@
+  <!doctype html>
+  <html lang="en">
+    <head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>Remoteok</title>
+      <!--logo web-->
+      <link rel="icon" type="image/png" href="./images/logo-square.webp">
+      <!--googel icon-->
+      <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+      <!--font asome-->
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free/css/all.min.css">
+      <!--font asome library icon-->
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+      <!-- google font -->
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+      <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+      <link rel="stylesheet" href="./css/style.css">
+    </head>
+    <body>
+
+      <!-- =========================
+          three btn header
+      ========================= -->
+      <header class="header">
+        <div class="container" id="container">
+        </div>
+      </header>
+
+      <!-- =========================
+          hiring baner
+      ========================= -->
+      <div>
+        <div class="hiring-banner" id="hiring-banner">
+        </div>
+      </div>
+
+      <!-- =========================
+          dropdown menj
+      ========================= -->
+      <div class="bg-2bar">
+        <!-- logo dropdown -->
+      <div class="filter-bar">
+        <div class="logo-section" tabindex="0">
+          <img src="" alt="Logo" class="logo">
+          <span><i class="fa-solid fa-angle-down fa-xl"></i></span>
+          <div id="logodropdown" class="logo-dropdown-content">
+              <div class="menu-grid">
+              </div>
+            </div>
+        </div>
+
+      <!-- search dropdown -->
+      <div id="dropdownBtn" class="filter-item w-mobile" 
+        style="position: relative; display: inline-block; width: 190px;">
+
+        <input class="input-search-1 input-base curser-plus" type="search" 
+          placeholder="🔍 Type..." 
+          id="filterinput"
+          >
+          <span class="arrow-down arrow-down-1">
+            <i class="fa-solid fa-angle-down fa-2x"></i>
+          </span>
+          
+        <div id="typedropdown" class="dropdown-content dropdown-content-1 dropdown-base">
+          <div id="list-search" class="dropdown-items">
+          </div>
+        </div>
+      </div>
+
+      <!-- location dropdown -->
+      <div class="filter-item filter-item-1-1">
+        <input class="location-input-style input-base curser-plus" id="locationInput" type="search" 
+          placeholder="🌏 Location"
+          >
+          <span class="arrow-down arrow-down-1">
+            <i class="fa-solid fa-angle-down fa-2x"></i>
+          </span>
+          
+          <div id="locationDropdown" class="dropdown-content drop-down-item-style-1 dropdown-base">
+
+          </div>
+        </div>
+
+          <!-- salary dropdown -->
+        <div class="filter-item main-salary-drop-down">
+          <input class="input-salary-style curser-plus" id="salaryinput" type="search" placeholder="💵 Salary"
+          readonly
+          >
+          <span class="arrow-down arrow-down-1">
+            <i class="fa-solid fa-angle-down fa-2x"></i>
+          </span>
+
+          <!-- salary range -->
+          <div id="salarydropdown" class="dropdown-content salary-drop-down-style-1 dropdown-base">
+          
+            <input class="input-range-salary" type="range" min="0" max="200" 
+              value="0" id="salaryrange"
+              >
+          </div>
+        </div>
+
+        <!-- menu benifit -->
+        <div class="filter-item filter-item-benifit">
+          <input  class="input-beni-style curser-plus" id="benefitsin" type="search"
+            placeholder="🎪 Benefits"
+            readonly
+            >
+            <span class="arrow-down arrow-down-1">
+              <i class="fa-solid fa-angle-down fa-2x"></i>
+            </span>
+          <div id="benefitsdropdown" class="dropdown-content drop-1 dropdown-base">
+          </div>
+        </div>
+
+      <!-- btn sort -->
+      <div class="filter-item sort-btn main-sort">
+      <input class="drop-down-sort curser-plus" id="shortinput" type="search" placeholder="🎪 Sort by"
+          readonly
+          >
+          <span class="arrow-down arrow-down-1">
+            <i class="fa-solid fa-angle-down fa-2x"></i>
+          </span>
+
+        <div id="short" class="dropdown-content sort-drop-down-style">
+        </div>
+      </div>
+      </div>
+
+      <!-- =========================
+          job list menu
+      ========================= -->
+      <div class="box-7" id="box-7">
+      </div>
+      </div>
+
+      <!-- =========================
+          job card
+      ========================= -->
+      <div class="job-board">
+      <div id="ad-section"></div>
+      <div id="job-list" data-id="1">
+      </div>
+      </div>
+      <!-- =========================
+          box message
+      ========================= -->
+      <div class="box-ms" id="box-ms">
+      </div>
+
+        <!-- =========================
+          job card 2
+        ========================= -->
+      <div class="job-board" style="margin-top: 25px;"  id="job-list-2">
+      </div>
+
+      <!-- foooter bar -->
+      <footer class="subscribe-bar" id="subscribe-bar">
+      </footer>
+        <!-- =========================
+              js script
+        ========================= -->
+      <script type="module" src="./js/main.js"></script>
+      <!-- <script src="./js/script.js"> -->
+    </body>
+  </html>
+
